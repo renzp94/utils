@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "tasks": {
+    "build": "pnpm install vitepress && pnpm exec vitepress build"
+  },
+  "deploy": {
+    "project": "static",
+    "include": [".vitepress/dist/**/*"],
+    "exclude": ["node_modules", "pages"]
+  }
+}
